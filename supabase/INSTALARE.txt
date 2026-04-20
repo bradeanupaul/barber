@@ -1,0 +1,24 @@
+DE CE NU EXISTA TABELE IN SUPABASE?
+----------------------------------
+Aplicatia Flutter e doar clientul. Baza de date traieste in proiectul tau Supabase
+si trebuie creata EXPLICIT ruland SQL-ul din acest folder. Nimic nu se "push-uieste"
+singur din Git in Supabase.
+
+PASI (ordine recomandata)
+-------------------------
+1) Supabase Dashboard -> SQL Editor -> New query.
+
+2) Deschide fisierul schema.sql din acest folder (tot continutul), lipeste in editor, Run.
+   Creeaza: users, organizations, barbers, portfolio_posts, services, bookings,
+   virtual_consults, chair_listings, chair_rentals, flash_drops, enum-uri, RLS, trigger.
+
+3) (Optional) storage_consult_photos.sql -> Run (bucket pentru poze virtual consult).
+
+4) Daca ai conturi deja in Authentication dar onboarding a picat inainte de pasul 2:
+   ruleaza backfill_users_from_auth.sql o data.
+
+5) In aplicatie: delogare / relogare sau Continue din nou.
+
+Daca la Run primesti erori de tip "policy already exists", proiectul are deja o parte
+din schema; spune ce linie crapa sau foloseste un proiect Supabase nou si ruleaza
+doar schema.sql pe baza goala.

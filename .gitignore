@@ -1,0 +1,16 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+*.iml
+.idea/
+*.lock
+
+# Env / secrets
+.env
+.env.*
+secrets.json
+
+# Generated (optional: remove these lines if you commit codegen)
+# lib/**/*.g.dart
+# lib/**/*.freezed.dart
